@@ -80,7 +80,13 @@ The final test-set results are summarized below. Bot is treated as the positive 
 Random Forest achieved the strongest overall balance of precision, recall, and F1-score. Logistic Regression achieved higher recall but generated substantially more false positives.
 
 The majority-class baseline illustrates why accuracy alone can be misleading when the dataset is highly imbalanced: it achieved 98.94% accuracy while detecting none of the Bot records.
+### Confusion Matrix
 
+![Random Forest Confusion Matrix](images/confusion_matrix.png)
+
+### Experimental Workflow
+
+![Experimental Workflow](images/architecture.png)
 ### Feature Importance and Ablation
 
 Destination Port was the most important feature in the trained Random Forest model, with an importance score of approximately 0.1839.
